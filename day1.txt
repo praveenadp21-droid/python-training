@@ -1,0 +1,40 @@
+1 15
+2 6
+3 64
+4 6
+5 n
+6 true
+7 4
+8 20
+9 true
+10 -6
+11 in
+12 20
+13 false
+14 true 
+15 is
+16  4 3
+17 10 13
+18 15
+19 true
+20 true
+21 10
+22 
+23 true,flase,true
+24 15.0
+25 10
+26 10
+27 true,false
+28
+29 ture,false,true
+30
+31(a% 4==0 and a%6=0 and a%12=0)
+32 (18<age<=25)
+33 a
+   b 
+whilea>0
+d=a%0
+b=b+d
+a//10
+if(b%2==0)
+ 
