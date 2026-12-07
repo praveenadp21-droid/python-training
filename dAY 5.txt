@@ -1,0 +1,437 @@
+1. Number Sequence Generator
+n = int(input("Enter N: "))
+i = 1
+while i <= n:
+print(i, end=" ")
+i += 1
+
+
+2. Reverse Counting
+n = int(input("Enter N: "))
+while n >= 1:
+print(n, end=" ")
+n -= 1
+
+
+3. Sum of Even Numbers
+n = int(input("Enter N: "))
+total = 0
+i = 2
+while i <= n:
+total += i
+i += 2
+print("Sum of even numbers:", total)
+
+4. Multiplication Table
+n = int(input("Enter a number: "))
+for i in range(1, 21):
+print(f"{n} x {i} = {n * i}")
+
+
+5. Factorial Calculator
+n = int(input("Enter N: "))
+if n < 0:
+print("Factorial is not defined for negative numbers")
+else:
+fact = 1
+for i in range(1, n + 1):
+fact *= i
+print("Factorial:", fact)
+
+
+6. Count Digits
+n = int(input("Enter an integer: "))
+n = abs(n)
+count = 1 if n == 0 else 0
+while n > 0:
+count += 1
+n //= 10
+print("Number of digits:", count)
+
+
+7. Reverse a Number
+n = int(input("Enter an integer: "))
+sign = -1 if n < 0 else 1
+n = abs(n)
+reverse = 0
+while n > 0:
+digit = n % 10
+reverse = reverse * 10 + digit
+n //= 10
+print("Reversed number:", sign * reverse)
+
+
+8. Sum of Digits
+n = abs(int(input("Enter a number: ")))
+total = 0
+while n > 0:
+Python Programming – 50 Problems Page 5
+print("Incorrect password")
+else:
+print("Account Locked")
+
+22. Employee Salary Processing
+total = 0
+highest = lowest = None
+above_50000 = 0
+for i in range(10):
+salary = float(input(f"Salary of employee {i + 1}: "))
+total += salary
+if highest is None or salary > highest:
+highest = salary
+if lowest is None or salary < lowest:
+lowest = salary
+if salary > 50000:
+above_50000 += 1
+print("Total salary expenditure:", total)
+print("Highest salary:", highest)
+print("Lowest salary:", lowest)
+print("Employees above 50000:", above_50000)
+print("Average salary:", total / 10)
+
+
+
+24. Bank Deposit and Withdrawal System
+balance = 5000
+while True:
+print("\n1.Deposit 2.Withdraw 3.Check balance 4.Exit")
+choice = input("Choose: ")
+if choice == "1":
+amount = float(input("Deposit amount: "))
+Python Programming – 50 Problems Page 6
+if amount > 0:
+balance += amount
+else:
+print("Invalid amount")
+elif choice == "2":
+amount = float(input("Withdrawal amount: "))
+if amount <= 0:
+print("Invalid amount")
+elif amount > balance:
+print("Insufficient balance")
+else:
+balance -= amount
+elif choice == "3":
+print("Balance: n", balance)
+elif choice == "4":
+break
+else:
+print("Invalid option")
+print("Final balance: n", balance)
+
+
+25. Bus Passenger Management System
+capacity = 40
+passengers = 0
+while True:
+print("\n1. Passenger enters 2. Passenger exits 3. Stop")
+choice = input("Choose: ")
+if choice == "1":
+if passengers < capacity:
+passengers += 1
+else:
+print("Bus is full")
+elif choice == "2":
+if passengers > 0:
+passengers -= 1
+else:
+print("No passengers to exit")
+elif choice == "3":
+break
+else:
+print("Invalid option")
+print("Current passengers:", passengers)
+print("Available seats:", capacity - passengers)
+print("Final passengers:", passengers)
+print("Remaining seats:", capacity - passengers)
+
+
+26. Daily Expense Tracker
+total = 0
+highest = lowest = None
+for day in range(1, 31):
+expense = float(input(f"Expense for day {day}: "))
+total += expense
+if highest is None or expense > highest:
+highest = expense
+if lowest is None or expense < lowest:
+lowest = expense
+print("Total monthly expenses:", total)
+print("Highest daily expense:", highest)
+print("Lowest daily expense:", lowest)
+print("Average daily spending:", total / 30)
+
+
+
+
+27. Product Stock Management
+total_stock = 0
+zero_stock = 0
+below_5 = 0
+highest = None
+highest_product = None
+for i in range(1, 11):
+stock = int(input(f"Stock of product {i}: "))
+total_stock += stock
+if stock == 0:
+zero_stock += 1
+print("Product", i, "has zero stock")
+if stock < 5:
+below_5 += 1
+if highest is None or stock > highest:
+highest = stock
+highest_product = i
+print("Total stock:", total_stock)
+Python Programming – 50 Problems Page 12
+current = 1
+if current > longest:
+longest = current
+print("Longest increasing contiguous length:", longest)
+# For the given list, [2, 4, 5, 6, 7] is not contiguous:
+# the contiguous increasing run [4, 5, 6, 7] has length 4.
+
+
+48. Find the Majority Element
+numbers = [2, 2, 1, 1, 2, 2, 2]
+candidate = None
+count = 0
+for value in numbers:
+if count == 0:
+candidate = value
+count = 1
+elif value == candidate:
+count += 1
+else:
+count -= 1
+occurrences = 0
+for value in numbers:
+if value == candidate:
+occurrences += 1
+if occurrences > len(numbers) // 2:
+print("Majority Element:", candidate)
+else:
+print("No majority element")
+
+
+
+
+31. Internet Data Usage Monitor
+total = 0
+maximum = minimum = None
+over_2_gb = 0
+for day in range(1, 8):
+usage = float(input(f"Data used on day {day} (GB): "))
+total += usage
+if maximum is None or usage > maximum:
+maximum = usage
+if minimum is None or usage < minimum:
+minimum = usage
+if usage > 2:
+over_2_gb += 1
+print("Weekly consumption:", total, "GB")
+print("Maximum daily usage:", maximum, "GB")
+print("Minimum daily usage:", minimum, "GB")
+print("Days above 2 GB:", over_2_gb)
+
+
+32. Employee Attendance System
+present = absent = 0
+for i in range(1, 31):
+status = input(f"Employee {i} attendance (P/A): ").strip().upper()
+while status not in ("P", "A"):
+print("Enter only P or A")
+status = input(f"Employee {i} attendance (P/A): ").strip().upper()
+if status == "P":
+present += 1
+Python Programming – 50 Problems Page 8
+else:
+absent += 1
+percentage = present / 30 * 100
+print("Present:", present)
+print("Absent:", absent)
+print("Attendance percentage:", percentage, "%"
+
+
+34. Customer Feedback Analyzer
+counts = [0, 0, 0, 0, 0]
+total = valid = 0
+for i in range(20):
+    rating = int(input(f"Rating from customer {i + 1} (1-5): "))
+    if rating < 1 or rating > 5:
+        print("Invalid rating ignored")
+        continue
+    counts[rating - 1] += 1
+    total += rating
+    valid += 1
+print("Rating counts:")
+for rating in range(1, 6):
+    print(rating, "star:", counts[rating - 1])
+if valid > 0:
+    average = total / valid
+    most_common = counts.index(max(counts)) + 1
+    print("Average rating:", average)
+    print("Most frequent rating:", most_common)
+else:
+    print("No valid ratings were entered"
+
+
+36. Second Largest Element
+numbers = [12, 35, 1, 10, 34, 1]
+largest = second = None
+for value in numbers:
+    if largest is None or value > largest:
+        if value != largest:
+            second = largest
+            largest = value
+    elif value != largest and (second is None or value > second):
+        second = value
+if second is None:
+    print("No second-largest distinct element")
+else:
+    print("Second Largest:", second)
+
+
+37. Move All Zeros to the End
+numbers = [0, 1, 0, 3, 12]
+position = 0
+for i in range(len(numbers)):
+    if numbers[i] != 0:
+        numbers[position] = numbers[i]
+        position += 1
+while position < len(numbers):
+    numbers[position] = 0
+    position += 1
+print(numbers)
+
+
+38. Find the Missing Number
+numbers = [1, 2, 4, 5, 6]
+n = len(numbers) + 1
+expected = n * (n + 1) // 2
+actual = 0
+for value in numbers:
+    actual += value
+print("Missing number:", expected - actual
+
+
+39. Maximum Consecutive Ones
+numbers = [1, 1, 0, 1, 1, 1, 0, 1]
+current = maximum = 0
+for value in numbers:
+    if value == 1:
+        current += 1
+        if current > maximum:
+            maximum = current
+    else:
+        current = 0
+print("Maximum consecutive ones:", maximum)
+
+40. Find the Duplicate Element
+numbers = [1, 3, 4, 2, 2]
+duplicate = None
+for i in range(len(numbers)):
+    for j in range(i + 1, len(numbers)):
+        if numbers[i] == numbers[j]:
+            duplicate = numbers[i]
+            break
+    if duplicate is not None:
+        break
+print("Duplicate element:", duplicate)
+
+
+
+42. Check Whether a String Is a Palindrome
+text = input("Enter a string: ")
+left = 0
+right = len(text) - 1
+is_palindrome = True
+while left < right:
+    if text[left] != text[right]:
+        is_palindrome = False
+        break
+    left += 1
+    right -= 1
+print("Palindrome" if is_palindrome else "Not a Palindrome")
+
+
+43. First Non-Repeating Character
+text = input("Enter a string: ")
+answer = None
+for i in range(len(text)):
+    count = 0
+    for j in range(len(text)):
+        if text[i] == text[j]:
+            count += 1
+    if count == 1:
+        answer = text[i]
+        break
+if answer is None:
+    print("No non-repeating character")
+else:
+    print("First non-repeating character:", answer)
+
+
+44. Find All Pairs With a Given Sum
+numbers = [2, 4, 3, 5, 7, 8, 9]
+target = 7
+for i in range(len(numbers)):
+    for j in range(i + 1, len(numbers)):
+        if numbers[i] + numbers[j] == target:
+            print((numbers[i], numbers[j]))
+
+
+45. Rotate an Array to the Right
+numbers = [1, 2, 3, 4, 5]
+k = 2
+n = len(numbers)
+if n > 0:
+    k = k % n
+    rotated = [0] * n
+    for i in range(n):
+        rotated[(i + k) % n] = numbers[i]
+    numbers = rotated
+print(numbers)
+
+
+46. Find the Equilibrium Index
+numbers = [1, 3, 5, 2, 2]
+total = 0
+for value in numbers:
+    total += value
+left_sum = 0
+answer = -1
+for i in range(len(numbers)):
+    right_sum = total - left_sum - numbers[i]
+    if left_sum == right_sum:
+        answer = i
+        break
+    left_sum += numbers[i]
+print("Equilibrium Index:", answer
+
+
+
+49. Best Time to Buy and Sell Stock
+prices = [7, 1, 5, 3, 6, 4]
+if len(prices) < 2:
+    profit = 0
+else:
+    minimum_price = prices[0]
+    profit = 0
+    for price in prices[1:]:
+        if price - minimum_price > profit:
+            profit = price - minimum_price
+        if price < minimum_price:
+            minimum_price = price
+print("Maximum profit:", profit)
+
+
+50. Maximum Subarray Sum
+numbers = [-2, 1, -3, 4, -1, 2, 1, -5, 4]
+if len(numbers) == 0:
+    print("Array is empty")
+else:
+    current_sum = maximum_sum = numbers[0]
+    for value in numbers[1:]:
+        current_sum = max(value, current_sum + value)
+        maximum_sum = max(maximum_sum, current_sum)
+    print("Maximum subarray sum:", maximum_sum)
